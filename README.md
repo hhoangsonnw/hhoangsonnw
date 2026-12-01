@@ -1,76 +1,53 @@
-<div align="center">
-
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Bui%20Hoang%20Son&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Digital%20Forensics%20%7C%20Malware%20Analysis%20%7C%20Blue%20Team&descSize=16&descAlignY=58&color=0:020617,45:1D4ED8,100:0F766E"
-  alt="Bui Hoang Son profile banner"
-  width="100%"
-/>
-
-<p><strong>Sophomore IT student at Hanoi University of Science and Technology (HUST) focused on Digital Forensics & Incident Response, memory forensics, malware analysis, and blue team operations.</strong></p>
-
-<p>I enjoy investigating suspicious activity, analyzing forensic artifacts, understanding attacker behavior, and turning evidence into clear, actionable findings.</p>
-
-</div>
-
----
 
 ## About Me
 
-- Sophomore IT student at **HUST**, building a deep focus on **DFIR** — tracing the full attack lifecycle from intrusion through artifact analysis and recovery.
-- I work with forensic artifacts from memory, network traffic, endpoints, logs, and suspicious files.
-- I care about evidence-driven analysis, clean reporting, repeatable workflows, and practical detection engineering.
-- Continuously improving through CTF challenges (HackTheBox, CyberDefenders) and various online competitions.
+I'm a junior IT student at **Hanoi University of Science and Technology (HUST)** with a growing interest in cloud infrastructure, networking, and solution architecture on Microsoft Azure.
 
----
+I enjoy understanding how systems fit together, designing solutions before implementing them, and learning through hands-on labs and technical documentation. My goal is to become an **Azure Solutions Architect** who designs reliable, secure, scalable, and cost-conscious cloud solutions.
 
-## Core Toolkit
+## Architecture & Technical Focus
 
-<div align="center">
+| Focus Area | What I'm Exploring |
+| :--- | :--- |
+| **Cloud Infrastructure** | Azure compute, virtual networks, resource design, and infrastructure automation |
+| **Cloud Networking** | Subnetting, network segmentation, DNS, secure connectivity, and hybrid networking |
+| **Identity, Security & Governance** | Microsoft Entra ID, RBAC, Azure Policy, and Zero Trust principles |
+| **Solution Architecture** | High availability, scalability, fault tolerance, and distributed system design |
 
-<p>
-  <img src="https://img.shields.io/badge/Digital%20Forensics-0F172A?style=for-the-badge" alt="Digital Forensics" />
-  <img src="https://img.shields.io/badge/Memory%20Forensics-1D4ED8?style=for-the-badge" alt="Memory Forensics" />
-  <img src="https://img.shields.io/badge/Network%20Forensics-0F766E?style=for-the-badge" alt="Network Forensics" />
-  <img src="https://img.shields.io/badge/Malware%20Analysis-991B1B?style=for-the-badge" alt="Malware Analysis" />
-  <img src="https://img.shields.io/badge/Incident%20Response-374151?style=for-the-badge" alt="Incident Response" />
-</p>
+I'm currently deepening my Azure knowledge and exploring Infrastructure as Code, advanced cloud networking, and architectural design through practical labs and continuous learning.
 
-<p>
-  <img src="https://img.shields.io/badge/Volatility-111827?style=for-the-badge" alt="Volatility" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/YARA-7F1D1D?style=for-the-badge" alt="YARA" />
-  <img src="https://img.shields.io/badge/IDA%20Pro-4B5563?style=for-the-badge" alt="IDA Pro" />
-  <img src="https://img.shields.io/badge/Ghidra-D97706?style=for-the-badge" alt="Ghidra" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" alt="Linux" />
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-</p>
+## Technical Toolkit
 
-</div>
+Technologies I've worked with through personal labs, hands-on exercises, and university projects.
 
----
+**Cloud & Identity**
 
-## Focus Areas
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square)
+![Azure Virtual Machines](https://img.shields.io/badge/Azure%20Virtual%20Machines-0078D4?style=flat-square)
+![Azure Virtual Network](https://img.shields.io/badge/Azure%20Virtual%20Network-0078D4?style=flat-square)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=flat-square)
+![Azure RBAC](https://img.shields.io/badge/Azure%20RBAC-0078D4?style=flat-square)
+![Azure Policy](https://img.shields.io/badge/Azure%20Policy-0078D4?style=flat-square)
 
-| Area | What I Work On | Typical Artifacts |
-| --- | --- | --- |
-| **Memory Forensics** | Process analysis, suspicious injection, persistence, credential traces | RAM images, process trees, handles, DLLs, Registry Hives |
-| **Network Forensics** | Packet inspection, traffic reconstruction, C2 indicators, anomaly detection | PCAPs, TCP streams, HTTP/TLS traffic, C2 detections |
-| **Malware Analysis** | Static and dynamic triage, behavior notes, indicators, basic reverse engineering | Strings, imports, IDA/Ghidra disassembly, stack calls, sandbox results, registry changes |
-| **Blue Team** | Detection logic, log review, alert investigation, incident documentation | SIEM events, Windows event logs, endpoint telemetry, IOCs |
+**Infrastructure & DevOps**
 
----
+![Linux](https://img.shields.io/badge/Linux-0F172A?style=flat-square&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-0F172A?style=flat-square&logo=gnubash&logoColor=white)
 
-## Current Activities
+**Programming Languages**
 
-- Writing forensic investigation writeups that document the evidence, timeline, impact, and conclusion clearly.
-- Publishing CTF solutions and investigation walkthroughs for HackTheBox, CyberDefenders, and various online competitions.
-- Building custom tools that facilitate forensic triage, evidence parsing, and detection workflow automation.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-34495E?style=flat-square)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0F766E,55:1D4ED8,100:020617"
-  alt="footer"
-  width="100%"
-/>
+**Observability & Performance**
 
-</div>
+![Grafana](https://img.shields.io/badge/Grafana-C76A08?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-C74429?style=flat-square&logo=prometheus&logoColor=white)
+![k6](https://img.shields.io/badge/k6-6651D6?style=flat-square&logo=k6&logoColor=white)
